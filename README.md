@@ -13,7 +13,7 @@ Building **AI Agents, Chatbots, AI-powered SaaS platforms, and Business Automati
 
 ## 👨‍💻 About Me
 
-I'm an AI-Driven Software Engineer building AI agents, chatbots, and full SaaS products powered by LLMs — covering backend architecture, database design, and AI-driven automation for businesses. I currently serve as a **Section Leader for Stanford's Code in Place 2026**, teaching Python to learners worldwide, and hold a **Google AI Professional Certificate**, **Google Prompting Essentials**, and solved 10/10 puzzles at **CS50x Puzzle Day 2026 (Harvard)**.
+I'm an AI-Driven Software Engineer building AI agents, chatbots, and full SaaS products powered by LLMs — covering backend architecture, database design, and AI-driven automation for businesses. I recently served as a **Section Leader for Stanford's Code in Place 2026**, taught Python to learners worldwide, and currently holds a **Google AI Professional Certificate**, **Google Prompting Essentials**, and solved 10/10 puzzles at **CS50x Puzzle Day 2026 (Harvard)**.
 
 ### 🎯 Core Competencies
 
