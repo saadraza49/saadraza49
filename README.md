@@ -13,14 +13,14 @@ Building **AI Agents, Chatbots, AI-powered SaaS platforms, and Business Automati
 
 ## 👨‍💻 About Me
 
-I'm an AI Engineer focused on building AI Agents, chatbots, and full SaaS products powered by LLMs — covering everything from backend architecture to AI-driven automation for businesses. I work across both SQL and NoSQL databases, and I currently serve as a **Section Leader for Stanford's Code in Place 2026**, teaching Python to learners worldwide. I also hold a **Google AI Specialization** and solved 10/10 puzzles at CS50 Puzzle Day 2026.
+I'm an AI-Driven Software Engineer building AI agents, chatbots, and full SaaS products powered by LLMs — covering backend architecture, database design, and AI-driven automation for businesses. I currently serve as a **Section Leader for Stanford's Code in Place 2026**, teaching Python to learners worldwide, and hold a **Google AI Professional Certificate**, **Google Prompting Essentials**, and solved 10/10 puzzles at **CS50x Puzzle Day 2026 (Harvard)**.
 
 ### 🎯 Core Competencies
 
 ```
 ✓ AI Agents & Chatbot Development      ✓ AI-Powered SaaS Platforms
-✓ AI / Business Process Automation     ✓ Backend API Development (FastAPI)
-✓ Database Design (MongoDB & PostgreSQL)   ✓ Python Programming
+✓ AI / Business Process Automation     ✓ Full Stack Development (Next.js + FastAPI)
+✓ Database Design (PostgreSQL & MongoDB)   ✓ Python Programming
 ```
 
 ---
@@ -31,21 +31,28 @@ I'm an AI Engineer focused on building AI Agents, chatbots, and full SaaS produc
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/JS-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 ### AI / Agents
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI%20Agents%20%26%20Chatbots-00A67E?style=for-the-badge&logo=openai&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Automation](https://img.shields.io/badge/Business%20Automation-FF6F00?style=for-the-badge&logo=zapier&logoColor=white)
 
 ### Backend & Databases
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-CC2927?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### DevOps & Tools
 
@@ -57,9 +64,21 @@ I'm an AI Engineer focused on building AI Agents, chatbots, and full SaaS produc
 
 ## 🚀 Featured Projects
 
+### [KARDEO](https://kardeo.vercel.app)
+**Tech Stack:** Next.js · Tailwind CSS · FastAPI · PostgreSQL
+> Healthcare/clinic platform with secure auth (httpOnly JWT cookies), booking, dashboard, and admin panel in progress.
+
+### [ApnaGPA](https://apnagpa.vercel.app)
+**Tech Stack:** HTML · CSS · JavaScript
+> GPA/CGPA calculator built for GCUF students, following the official university grading policy.
+
 ### [Customer Churn Prediction](https://github.com/saadraza49/customer-churn-prediction)
 **Tech Stack:** Python · Scikit-learn · Pandas · Matplotlib · Seaborn
 > End-to-end ML pipeline predicting customer churn using Logistic Regression and KNN, with full preprocessing, feature engineering, and model comparison. Final Project — AI Course by Hunarmand Punjab.
+
+### AI-Powered Email Automation (n8n)
+**Tech Stack:** n8n · Groq AI · Excel
+> Workflow that reads Excel data, filters rows, generates personalized name meanings via Groq AI, and auto-sends emails to each recipient.
 
 ---
 
