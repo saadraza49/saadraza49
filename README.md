@@ -1,104 +1,253 @@
-# Muhammad Saad Raza — AI Engineer
-
-Building **AI Agents, Chatbots, AI-powered SaaS platforms, and Business Automation** systems.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=Google-Chrome&logoColor=white)](https://saadraza.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-saadraza/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)](https://leetcode.com/u/saadraza49)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saadraza49@gmail.com)
-
-![](https://komarev.com/ghpvc/?username=saadraza49&color=green)
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0b3d2e,100:00c36b&height=220&section=header&text=Saad%20Raza&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20AI%20Engineer%20%E2%80%A2%20AI%20Agents%20%E2%80%A2%20Automation%20%E2%80%A2%20SaaS&descAlignY=58&descSize=18&descColor=a7f3d0"/>
+ 
+<div align="center">
+ 
+<a href="https://github.com/saadraza49">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1200&color=00E58A&center=true&vCenter=true&width=750&lines=%F0%9F%A4%96+Building+AI+agents%2C+chatbots+%26+automation+systems;%F0%9F%93%9A+BS+Software+Engineering+%7C+GCUF+Faisalabad;%F0%9F%9A%80+From+idea+to+deployed+product%2C+end+to+end;%E2%9C%A8+Stanford+Section+Leader+%7C+CS50x+Puzzle+Day+Winner" alt="Typing SVG" />
+</a>
+ 
+<br/><br/>
+ 
+[![GitHub](https://img.shields.io/badge/-GitHub-000000?style=for-the-badge&logo=github&logoColor=00E58A)](https://github.com/saadraza49)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00E58A)](https://www.linkedin.com/in/m-saadraza/)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00E58A)](https://saadraza.vercel.app)
+ 
+<br/>
+ 
+![Profile Views](https://komarev.com/ghpvc/?username=saadraza49&color=00c36b&style=flat-square&label=Profile+Visitors)
+![GitHub followers](https://img.shields.io/github/followers/saadraza49?style=flat-square&color=00c36b&label=Followers)
+ 
+</div>
+ 
 ---
-
-## 👨‍💻 About Me
-
-I'm an AI-Driven Software Engineer building AI agents, chatbots, and full SaaS products powered by LLMs — covering backend architecture, database design, and AI-driven automation for businesses. I recently served as a **Section Leader for Stanford's Code in Place 2026**, taught Python to learners worldwide, and currently holds a **Google AI Professional Certificate**, **Google Prompting Essentials**, and solved 10/10 puzzles at **CS50x Puzzle Day 2026 (Harvard)**.
-
-### 🎯 Core Competencies
-
+ 
+## ◈ &nbsp; Who Am I?
+ 
+```yaml
+name:       Saad Raza
+role:       Full Stack AI Engineer
+education:  BS Software Engineering @ GCUF (CGPA 3.67)
+focus:      AI agents, chatbots, SaaS & business automation
+location:   Faisalabad, Pakistan 🇵🇰
+status:     Building, shipping, learning
 ```
-✓ AI Agents & Chatbot Development      ✓ AI-Powered SaaS Platforms
-✓ AI / Business Process Automation     ✓ Full Stack Development (Next.js + FastAPI)
-✓ Database Design (PostgreSQL & MongoDB)   ✓ Python Programming
+ 
+I build **complete products**, not just models or just interfaces. From the FastAPI backend and the database, to the Next.js frontend and the AI layer on top, I like owning the whole thing.
+ 
+My sweet spot is **AI-powered systems that solve real business problems**: agents that act, chatbots that actually help, and automations that save hours of manual work.
+ 
+> *"Every project is a step forward. Every bug is a lesson. Every commit is growth."*
+ 
+---
+ 
+## ◈ &nbsp; About Me
+ 
+🎓 &nbsp; **BS Software Engineering** student at GCUF, CGPA **3.67**<br/>
+🤖 &nbsp; Building **AI agents, RAG pipelines & chatbots**<br/>
+⚙️ &nbsp; Automating workflows with **n8n** + LLM APIs<br/>
+🌐 &nbsp; Shipping **full-stack SaaS** with FastAPI & Next.js<br/>
+🔌 &nbsp; Hands-on **hardware** experience with Arduino<br/>
+🎯 &nbsp; Goal: build AI products that businesses rely on
+ 
+---
+ 
+## ◈ &nbsp; Tech Stack & Tools
+ 
+<div align="center">
+ 
+### Languages & Frameworks
+<br/>
+ 
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=ffffff)
+![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-0d1117?style=for-the-badge&logo=flutter&logoColor=02569B)
+ 
+<br/>
+ 
+### Databases & Vector Stores
+<br/>
+ 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![Pinecone](https://img.shields.io/badge/Pinecone-0d1117?style=for-the-badge&logo=pinecone&logoColor=ffffff)
+ 
+<br/>
+ 
+### AI & Automation
+<br/>
+ 
+![n8n](https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=EA4B71)
+![Gemini](https://img.shields.io/badge/Gemini-0d1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
+![Groq](https://img.shields.io/badge/Groq-0d1117?style=for-the-badge&logoColor=F55036&labelColor=0d1117&color=0d1117)
+![Cohere](https://img.shields.io/badge/Cohere-0d1117?style=for-the-badge&logoColor=39594D&labelColor=0d1117&color=0d1117)
+ 
+<br/>
+ 
+### Tools & Deployment
+<br/>
+ 
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff)
+![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=ffffff)
+![Arduino](https://img.shields.io/badge/Arduino-0d1117?style=for-the-badge&logo=arduino&logoColor=00979D)
+ 
+</div>
+ 
+---
+ 
+## ◈ &nbsp; Featured Projects
+ 
+<div align="center">
+ 
+| 🚀 | Project | What it is | Stack |
+|:--:|---------|------------|-------|
+| 🏋️ | **KARDEO** | AI-powered gym & fitness SaaS with AI coaching | FastAPI · MongoDB · Next.js · Flutter · Gemini |
+| 📧 | **Gmail RAG Pipeline** | Automation that answers questions over email using retrieval | n8n · Cohere · Pinecone · Groq |
+| 📖 | **Book Summary Automation** | Upload a book PDF (100 to 1000+ pages), get a structured summary | FastAPI · Next.js · Groq / Gemini |
+| 🎓 | **ApnaGPA** | GPA calculator built for GCUF students | Web app · Vercel |
+| ✈️ | **Flight Management System** | Capstone with bookings, refunds, waitlists, fraud checks & RAG | FastAPI · n8n · Supabase · Pinecone |
+| 🎮 | **Simon Says Memory Game** | Arduino colour-memory game (full marks) | Arduino · C++ |
+ 
+<sub>More projects coming soon. Currently building new ones.</sub>
+ 
+</div>
+ 
+---
+ 
+## ◈ &nbsp; Achievements
+ 
+<div align="center">
+ 
+| 🏆 | Achievement |
+|:--:|-------------|
+| 🎓 | **Stanford Code in Place 2026**: Section Leader, taught Python to a global cohort |
+| 🧩 | **Harvard CS50x Puzzle Day 2026**: Winner |
+| ⚡ | Competed in a **12-hour extreme-level n8n automation hackathon**, building a production-style multi-system workflow |
+| 🤖 | **Google AI Certifications**, including Prompting Essentials |
+| 🌍 | **Aspire Leaders Program 2026** (Cohort 3), 40 hours of coursework |
+| 📊 | **CGPA 3.67** in BS Software Engineering at GCUF |
+ 
+</div>
+ 
+---
+ 
+## ◈ &nbsp; Learning Roadmap
+ 
 ```
-
+╔══════════════════════════════════════════════════════════════════╗
+║                  🚀  MY JOURNEY AS AN AI ENGINEER                ║
+╠══════════════════════════════════════════════════════════════════╣
+║                                                                  ║
+║   PHASE 1 ✅   Full Stack Foundations                            ║
+║   ──────────   Python · JavaScript · FastAPI · Next.js · React   ║
+║                Databases, auth, APIs & deployment                 ║
+║                                                                  ║
+║   PHASE 2 🔄   AI Agents & Automation  (IN PROGRESS)             ║
+║   ──────────   n8n · RAG · LLM APIs · Vector databases           ║
+║                Chatbots, agents & business workflows              ║
+║                                                                  ║
+║   PHASE 3 🎯   Production AI Products  (TARGET)                  ║
+║   ──────────   Multi-agent systems · AI SaaS · Scale             ║
+║                Shipping AI that real businesses depend on         ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+```
+ 
 ---
-
-## 🛠️ Skills
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JS-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### AI / Agents
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Automation](https://img.shields.io/badge/Business%20Automation-FF6F00?style=for-the-badge&logo=zapier&logoColor=white)
-
-### Backend & Databases
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### DevOps & Tools
-
-![Git](https://img.shields.io/badge/Git-%23F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
+ 
+## ◈ &nbsp; GitHub Stats & Activity
+ 
+<div align="center">
+ 
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saadraza49&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E58A&icon_color=00c36b&text_color=a8b2d8&count_private=true&include_all_commits=false" />
+<img width="49%" src="https://github-readme-streak-stats-eight.vercel.app?user=saadraza49&theme=tokyonight&hide_border=true&background=0d1117&stroke=00c36b&ring=00E58A&fire=f59e0b&currStreakLabel=00E58A&sideLabels=00E58A&dates=a8b2d8" />
+ 
+</div>
+ 
+<div align="center">
+<br/>
+ 
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saadraza49&theme=tokyonight&hide_border=true"/>
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saadraza49&theme=tokyonight&hide_border=true"/>
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saadraza49&theme=tokyonight&hide_border=true"/>
+ 
+</div>
+ 
+<div align="center">
+<br/>
+ 
+<img width="70%" src="https://github-readme-activity-graph.vercel.app/graph?username=saadraza49&bg_color=0d1117&color=00E58A&line=00c36b&point=f59e0b&area=true&hide_border=true&area_color=0b3d2e" />
+ 
+</div>
+ 
+<div align="center">
+<br/>
+ 
+<img width="95%" src="https://ghchart.rshah.org/00c36b/saadraza49" alt="saadraza49's GitHub Contribution Chart" />
+ 
+</div>
+ 
+<div align="center">
+<br/>
+ 
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saadraza49&theme=tokyonight&hide_border=true"/>
+ 
+</div>
+ 
 ---
-
-## 🚀 Featured Projects
-
-### [KARDEO](https://kardeo.vercel.app)
-**Tech Stack:** Next.js · Tailwind CSS · FastAPI · PostgreSQL
-> Healthcare/clinic platform with secure auth (httpOnly JWT cookies), booking, dashboard, and admin panel in progress.
-
-### [ApnaGPA](https://apnagpa.vercel.app)
-**Tech Stack:** HTML · CSS · JavaScript
-> GPA/CGPA calculator built for GCUF students, following the official university grading policy.
-
-### [Customer Churn Prediction](https://github.com/saadraza49/customer-churn-prediction)
-**Tech Stack:** Python · Scikit-learn · Pandas · Matplotlib · Seaborn
-> End-to-end ML pipeline predicting customer churn using Logistic Regression and KNN, with full preprocessing, feature engineering, and model comparison. Final Project — AI Course by Hunarmand Punjab.
-
-### AI-Powered Email Automation (n8n)
-**Tech Stack:** n8n · Groq AI · Excel
-> Workflow that reads Excel data, filters rows, generates personalized name meanings via Groq AI, and auto-sends emails to each recipient.
-
+ 
+## ◈ &nbsp; Currently Working On
+ 
+<div align="center">
+ 
+| 🔬 | What | Why |
+|:--:|------|-----|
+| 🤖 | AI agents & RAG pipelines | The core of modern AI products |
+| ⚙️ | n8n automation workflows | Real business processes, automated |
+| 🌐 | Full-stack AI SaaS projects | Turning ideas into live products |
+| 📁 | New portfolio projects | Building a stronger body of public work |
+ 
+</div>
+ 
 ---
-
-## 🎓 Education & Learning
-
-| Institution |
-|---|
-| ![GCUF](https://img.shields.io/badge/GCUF-Software%20Engineering-cyan?style=for-the-badge) |
-| ![SMIT](https://img.shields.io/badge/SMIT-AI%20%26%20Data%20Science-green?style=for-the-badge) |
-
+ 
+## ◈ &nbsp; Dev Quote of the Day
+ 
+<div align="center">
+ 
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="70%"/>
+ 
+</div>
+ 
 ---
-
-## 📫 Let's Connect
-
-**Open to:** AI Agent & Chatbot Projects · SaaS Development · AI Automation · Backend Development · Freelance Work
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-4285F4?style=for-the-badge)](https://saadraza.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge)](https://www.linkedin.com/in/m-saadraza/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Follow-FFA116?style=for-the-badge)](https://leetcode.com/u/saadraza49)
-
+ 
+## ◈ &nbsp; Let's Connect
+ 
+<div align="center">
+ 
+<a href="https://github.com/saadraza49">
+  <img src="https://img.shields.io/badge/GitHub-%40saadraza49-00E58A?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/m-saadraza/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-00E58A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/>
+</a>
+&nbsp;
+<a href="https://saadraza.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-00E58A?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117"/>
+</a>
+ 
+<br/><br/>
+ 
+💬 &nbsp; *Open to collaborations, AI automation projects, and freelance opportunities!*
+ 
+</div>
+ 
 ---
-
-*⭐ [saadraza49](https://github.com/saadraza49) — building AI agents and automation that solve real business problems.*
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c36b,50:0b3d2e,100:000000&height=130&section=footer&text=Keep%20Building.%20Keep%20Shipping.&fontSize=20&fontColor=a7f3d0&animation=twinkling&fontAlignY=65"/>
+ 
