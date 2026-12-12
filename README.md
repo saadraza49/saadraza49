@@ -22,9 +22,9 @@
 ---
  
 ## ◈ &nbsp; Who Am I?
-
+ 
 <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif"/>
-
+ 
 ```yaml
 name:       Saad Raza
 role:       Full Stack AI Engineer
@@ -39,6 +39,8 @@ I build **complete products**, not just models or just interfaces. From the Fast
 My sweet spot is **AI-powered systems that solve real business problems**: agents that act, chatbots that actually help, and automations that save hours of manual work.
  
 > *"Every project is a step forward. Every bug is a lesson. Every commit is growth."*
+ 
+<br clear="right"/>
  
 ---
  
@@ -84,6 +86,8 @@ My sweet spot is **AI-powered systems that solve real business problems**: agent
  
 ![n8n](https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=EA4B71)
 ![Gemini](https://img.shields.io/badge/Gemini-0d1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
+![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=1C3C3C)
+![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logoColor=00E58A&labelColor=0d1117&color=0d1117)
 ![Groq](https://img.shields.io/badge/Groq-0d1117?style=for-the-badge&logoColor=F55036&labelColor=0d1117&color=0d1117)
 ![Cohere](https://img.shields.io/badge/Cohere-0d1117?style=for-the-badge&logoColor=39594D&labelColor=0d1117&color=0d1117)
  
@@ -149,7 +153,7 @@ My sweet spot is **AI-powered systems that solve real business problems**: agent
 ║                Databases, auth, APIs & deployment                 ║
 ║                                                                  ║
 ║   PHASE 2 🔄   AI Agents & Automation  (IN PROGRESS)             ║
-║   ──────────   n8n · RAG · LLM APIs · Vector databases           ║
+║   ──────────   n8n · RAG · LangChain · LangGraph · LLM APIs      ║
 ║                Chatbots, agents & business workflows              ║
 ║                                                                  ║
 ║   PHASE 3 🎯   Production AI Products  (TARGET)                  ║
